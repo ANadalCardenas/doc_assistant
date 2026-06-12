@@ -1,4 +1,4 @@
-# DocDacity Intelligent Document Assistant
+# Doc Assistant
 
 A conversational AI assistant for querying, summarising, and performing calculations over a collection of business documents (invoices, contracts, and insurance claims). Built with LangChain, LangGraph, and OpenAI's GPT-4o.
 
@@ -15,7 +15,7 @@ A conversational AI assistant for querying, summarising, and performing calculat
 ## Project Structure
 
 ```
-doc_assistant_project/
+doc_assistant/
 ├── main.py                  # Entry point and interactive CLI loop
 ├── requirements.txt
 ├── .env                     # API key and config (not committed)
@@ -38,7 +38,7 @@ doc_assistant_project/
 1. Clone the repository and navigate into it:
    ```bash
    git clone <repo-url>
-   cd doc_assistant_project
+   cd doc_assistant
    ```
 
 2. Create and activate a virtual environment:
