@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+
+# Project runtime output
+sessions/
+logs/
+*.log
