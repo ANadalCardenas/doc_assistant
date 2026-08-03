@@ -19,16 +19,16 @@ class AnswerResponse(BaseModel):
     answer: str
     question: str
     sources: List[str]
-    confidence: float
+    confidence: float = Field(ge=0.0, le=1.0)
     timestamp: datetime
 
 class UserIntent(BaseModel):
     """
-    This schema helps the system understand what type of 
+    This schema helps the system understand what type of
     request the user is making and route it to the appropriate agent.
     """
-    intent_type : str #("qa", "summarization", "calculation", or "unknown")
-    confidence: float
+    intent_type: Literal["qa", "summarization", "calculation", "unknown"]
+    confidence: float = Field(ge=0.0, le=1.0)
     reasoning: str # explanation for the classification decision
 
 class SummarizationResponse(BaseModel):

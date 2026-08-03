@@ -90,12 +90,12 @@ def _make_calc():
 
 def test_calculator_valid_expression():
     calc = _make_calc()
-    assert calc.invoke({"math_expression": "2 + 3"}) == 5
+    assert calc.invoke({"math_expression": "2 + 3"}) == "5"
 
 
 def test_calculator_complex_expression():
     calc = _make_calc()
-    assert calc.invoke({"math_expression": "(10 * 3) / 2"}) == 15.0
+    assert calc.invoke({"math_expression": "(10 * 3) / 2"}) == "15.0"
 
 
 def test_calculator_invalid_expression():

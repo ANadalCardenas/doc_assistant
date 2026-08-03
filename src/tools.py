@@ -74,7 +74,7 @@ def create_calculator_tool(logger: ToolLogger):
                 result = eval(math_expression)
                 # Log the successful calculation
                 logger.log_tool_use("calculator", {"expression": math_expression}, result)
-                return result
+                return str(result)
             except Exception as e:
                 # Evaluation failed (e.g. division by zero, malformed expression)
                 error_msg = f"Error evaluating expression: {str(e)}"
